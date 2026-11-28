@@ -14,10 +14,10 @@ PacketLM G59 (HOLD) localized the residual cost: state carriage and per-evaluati
 
 ## Evolutionary path
 
-### Phase 0 — Instrument lock and baseline (current)
-- Pin the exact learning-amortization instrument commit used for PacketLM G59.
-- Reproduce the G59 cost decomposition on this repo to confirm the baseline is identical.
-- Define the first pre-registered prediction for the new geometry before any code that could affect measurements.
+### Phase 0 — Instrument lock and baseline (in progress)
+- [x] Pin the exact learning-amortization instrument commit used for PacketLM G59. See `docs/INSTRUMENT.md` (tag `instrument-v1` = `70297af`).
+- [ ] Reproduce the G59 cost decomposition on this repo to confirm the baseline is identical.
+- [ ] Define the first pre-registered prediction for the new geometry before any code that could affect measurements.
 
 ### Phase 1 — Bounded hyperdimensional substrate
 - Replace or extend the Packet interface with high-dimensional binary codes (fixed dimension, sparse or dense as required by the bound).
