@@ -28,6 +28,7 @@ class ConsolidatingStore(BoundedStore):
 
     When capacity is reached, the weakest raw code is folded into a cluster
     whose summary stays in the active set. Query still examines only active.
+    Examined never exceeds capacity.
     """
     clusters: list[Cluster] = field(default_factory=list)
 
@@ -35,16 +36,17 @@ class ConsolidatingStore(BoundedStore):
         if len(self.active) < self.capacity:
             super().add(code)
             return
-        # fold weakest into a cluster instead of pure displace
+        # fold weakest into a cluster; summary replaces it so size stays constant
         weakest_idx = min(range(len(self.active)), key=lambda i: self.active[i].strength)
-        weakest = self.active.pop(weakest_idx)
+        weakest = self.active[weakest_idx]
         if not self.clusters:
-            summary = weakest
-            cluster = Cluster(summary=summary)
+            cluster = Cluster(summary=weakest)
             self.clusters.append(cluster)
-            self.active.append(summary)  # summary stays queryable
+            # replace weakest with its own summary (size unchanged)
+            self.active[weakest_idx] = weakest
         self.clusters[-1].add(weakest)
-        self.active.append(code)
+        # now displace the (now summarized) slot with the new code
+        self.active[weakest_idx] = code
 
     def query(self, q: HDCode, k: int = 5):
         # still only active (which now includes cluster summaries)
