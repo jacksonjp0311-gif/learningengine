@@ -6,19 +6,23 @@ Minimal engine emits instrument-compatible CSV. Structural only.
 
 ## 2026-11-28 — field that remembers what it composed
 
-Field acquires, queries the active set, binds and writes compositions back, strengthens hits, decays unused. Bound held. Accuracy not claimed.
+Field acquires, queries the active set, binds and writes compositions back. Bound held.
 
 ## 2026-11-28 — fresh-seed local scaling (P1 and P2)
 
-7 fresh seeds. Capacity 64.
-
-- P1: examined = 64, alphas all ≤ 0.019. Pass.
-- P2: examined = 64 after 4096 under consolidation. Pass.
-
-Receipt: `artifacts/p1_p2_fresh.json`. Local scaling only. Not amortization.
+P1 and P2 passed. Examined stayed 64. Alphas flat. Receipt: `artifacts/p1_p2_fresh.json`.
 
 ## 2026-11-28 — empty-start reference arm
 
-`EmptyStart` clears the store before every task. Paired emission with `Field` produces a single instrument-format CSV containing both arms. Format confirmed. Not a measurement of A.
+Contrast arms exist. Paired format confirmed.
 
-The contrast the instrument requires now exists structurally. Phase 3 remains a draft until curricula, accuracy, and decision rules are frozen before any run.
+## 2026-11-28 — G1 first instrument run (HOLD)
+
+Pre-registration frozen in `docs/PHASE3_MINIMAL.md` before the run.
+Instrument: `instrument-v1` / `70297af`. 7 seeds, 32 tasks, CPU seconds.
+
+A_32 = −2.0196 [−2.2022, −1.8519]. Lower CI negative. HOLD.
+
+Receipt: `artifacts/G1_receipt.json` and `docs/G1.md`.
+
+Local bound holds. Full-cost contrast does not. Result retained. No post-hoc rule change.
