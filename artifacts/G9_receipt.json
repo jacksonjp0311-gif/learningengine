@@ -1,0 +1,11 @@
+{
+  "gate": "G9",
+  "instrument": "70297af",
+  "pre_registration": "docs/PHASE3_G9.md",
+  "engine": "Greater: relevance discount + reuse write-back",
+  "A_64": 0.6086,
+  "ci_95": [0.6041, 0.6133],
+  "break_even": 1,
+  "decision": "PASS",
+  "note": "CPU seconds. Heavier burn. Mixed new facts and exact repeats. Lower CI positive."
+}
