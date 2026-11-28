@@ -1,13 +1,9 @@
 # Evolution log
 
-## G1–G5b
-See prior entries. G3, G4, G5b PASS on reuse / novel-from-pool. Acquisition flat under uniform XOR.
-
 ## G7 (PASS)
-Relevance-weighted binding vs uniform reference, expanding pool, ops.
+Relevance-weighted ops. A = +0.242. Independent match. Intake cost moved with prior knowledge under ops accounting.
 
-A_48 = +0.242 [+0.241, +0.242]. Break-even 2. Lower CI positive.
+## G8 (HOLD)
+Same discount, measured CPU. A = −0.093 [−0.165, −0.029]. Lower CI negative.
 
-First gate where intake cost itself moved with what was already known. Ops proxy, not wall-clock. Independent reimplementation not yet run.
-
-Receipt: `artifacts/G7_receipt.json`.
+Ops result stands. Wall-clock translation under this burn loop does not. Claim boundary remains G7 (ops), not CPU.
