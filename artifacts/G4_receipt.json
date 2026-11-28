@@ -1,0 +1,12 @@
+{
+  "gate": "G4",
+  "instrument": "70297af",
+  "pre_registration": "docs/PHASE3_G4.md",
+  "curriculum": "8 compositional triples, each repeated once",
+  "A_16": 0.2398,
+  "ci_95": [0.1673, 0.3095],
+  "break_even": 10,
+  "trend_per_task": 0.0868,
+  "decision": "PASS",
+  "boundaries": "Repeated compositional queries only. Composed code was written back and reused. Not novel compositions. Not learning-to-learn. Independent verification still required."
+}
