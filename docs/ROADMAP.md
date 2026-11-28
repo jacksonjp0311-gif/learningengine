@@ -17,13 +17,13 @@ PacketLM G59 (HOLD) localized the residual cost: state carriage and per-evaluati
 ### Phase 0 — Instrument lock and baseline (in progress)
 - [x] Pin the exact learning-amortization instrument commit used for PacketLM G59. See `docs/INSTRUMENT.md` (tag `instrument-v1` = `70297af`).
 - [ ] Reproduce the G59 cost decomposition on this repo to confirm the baseline is identical.
-- [ ] Define the first pre-registered prediction for the new geometry before any code that could affect measurements.
+- [x] Define the first pre-registered prediction for the new geometry before any measurement that could affect results. See `docs/PHASE1.md` (P1).
 
-### Phase 1 — Bounded hyperdimensional substrate
-- Replace or extend the Packet interface with high-dimensional binary codes (fixed dimension, sparse or dense as required by the bound).
-- Implement explicit working-set / cluster / exemplar bounds so that the set of codes examined on a query does not grow linearly with total knowledge.
-- Preserve selective activation, composition via surplus or binding, and receipt on every keep.
-- Measure only local scaling (task CPU, work, charged cost) before any full amortization run.
+### Phase 1 — Bounded hyperdimensional substrate (started)
+- [x] Extend Packet interface with fixed-dimension binary HD codes (XOR bind, OR bundle). See `learningengine/hd.py`.
+- [x] Explicit working-set bound (`BoundedStore`, capacity 64). Query examines only the active set. Long-term is not scanned.
+- [ ] Local scaling measurement against pre-registered P1 (active-only α ≤ 0.2 from 256 → 4096). Fresh seeds only.
+- [ ] If P1 fails, stop and redesign the bound. No full amortization run until local check passes.
 
 ### Phase 2 — Cost control and consolidation
 - Separate working memory from long-term store.
