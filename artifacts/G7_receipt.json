@@ -1,0 +1,13 @@
+{
+  "gate": "G7",
+  "instrument": "70297af",
+  "pre_registration": "docs/PHASE3_G7.md",
+  "contrast": "relevance-weighted continual vs uniform reference, expanding pool, ops",
+  "seeds": "9001-9015",
+  "A_48": 0.2416,
+  "ci_95": [0.2413, 0.2419],
+  "sign_flip_p": 0.000061,
+  "break_even": 2,
+  "decision": "PASS",
+  "boundaries": "Operation-count proxy, not wall-clock CPU. Relevance discount is the mechanism. Not a claim that raw novel intake is free. Independent reimplementation not yet run."
+}
