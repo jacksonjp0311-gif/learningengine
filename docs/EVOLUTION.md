@@ -10,8 +10,7 @@ Indexed. A = −0.176.
 Exact repeats. A = +0.335 [+0.284, +0.385].
 
 ## G4 (PASS)
-Repeated compositional queries. Pre-registered in `docs/PHASE3_G4.md`.
+Repeated compositions. A = +0.240 [+0.167, +0.310].
 
-A_16 = +0.240 [+0.167, +0.310]. Break-even 10. Trend positive.
-
-Boundaries: repeated compositions only. Not novel. Independent verification still required.
+## G5 (HOLD)
+Novel compositions. A = +0.100 [−0.308, +0.334]. CI crosses zero. Claim stays at G4.
