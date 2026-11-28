@@ -1,19 +1,17 @@
 # Evolution log
 
-## 2026-11-28 — G1 (HOLD)
+## G1 (HOLD)
+A = −2.02. Retrieval residual.
 
-A_32 = −2.02. Retrieval residual.
+## G2 (HOLD)
+Indexed. A = −0.176.
 
-## 2026-11-28 — G2 (HOLD)
+## G3 (PASS)
+Exact repeats. A = +0.335 [+0.284, +0.385].
 
-Indexed retrieval. A_32 = −0.176. Improved. Still negative.
+## G4 (PASS)
+Repeated compositional queries. Pre-registered in `docs/PHASE3_G4.md`.
 
-## 2026-11-28 — G3 (PASS)
+A_16 = +0.240 [+0.167, +0.310]. Break-even 10. Trend positive.
 
-Reuse on exact repeats. Pre-registered in `docs/PHASE3_G3.md`.
-
-A_31 = +0.335 [+0.284, +0.385]. Lower CI positive. PASS under frozen rule.
-
-Break-even at 1. Receipt: `artifacts/G3_receipt.json`.
-
-Boundaries: repeat curriculum only. Not compositional. Not learning-to-learn on novel tasks. Independent verification still required.
+Boundaries: repeated compositions only. Not novel. Independent verification still required.
