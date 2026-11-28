@@ -10,11 +10,15 @@ Field acquires, queries the active set, binds and writes compositions back, stre
 
 ## 2026-11-28 — fresh-seed local scaling (P1 and P2)
 
-7 fresh seeds (101, 202, 303, 404, 505, 606, 707). Capacity fixed at 64.
+7 fresh seeds. Capacity 64.
 
-- P1: examined = 64 at 256 and 4096 on every seed. Alphas (256 → 4096) all ≤ 0.019. Pass.
-- P2: examined = 64 after 4096 facts under consolidation on every seed. Pass.
+- P1: examined = 64, alphas all ≤ 0.019. Pass.
+- P2: examined = 64 after 4096 under consolidation. Pass.
 
-Receipt: `artifacts/p1_p2_fresh.json`.
+Receipt: `artifacts/p1_p2_fresh.json`. Local scaling only. Not amortization.
 
-Local scaling only. Not amortization. A has not been computed. The bound flattens examined cost on these seeds. That is the condition required before a Phase 3 draft can be frozen.
+## 2026-11-28 — empty-start reference arm
+
+`EmptyStart` clears the store before every task. Paired emission with `Field` produces a single instrument-format CSV containing both arms. Format confirmed. Not a measurement of A.
+
+The contrast the instrument requires now exists structurally. Phase 3 remains a draft until curricula, accuracy, and decision rules are frozen before any run.
