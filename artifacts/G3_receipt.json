@@ -1,0 +1,14 @@
+{
+  "gate": "G3",
+  "instrument": "learning-amortization instrument-v1 / 70297af",
+  "pre_registration": "docs/PHASE3_G3.md",
+  "curriculum": "16 unique facts, each repeated once (32 tasks)",
+  "seeds": [3001, 3002, 3003, 3004, 3005, 3006, 3007],
+  "A_31": 0.3352,
+  "ci_95": [0.2838, 0.3851],
+  "sign_flip_p": 0.01562,
+  "break_even": 1,
+  "decision": "PASS",
+  "rule": "Lower 95% CI of A > 0. Lower CI = +0.2838. PASS.",
+  "boundaries": "Repeat curriculum. Reuse skips re-acquisition. Not compositional generalization. Not learning-to-learn on novel tasks. Independent verification still required before any stronger claim."
+}
