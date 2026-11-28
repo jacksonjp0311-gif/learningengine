@@ -1,0 +1,13 @@
+{
+  "gate": "G5b",
+  "instrument": "70297af",
+  "pre_registration": "docs/PHASE3_G5b.md",
+  "curriculum": "32 novel compositions from pool of 12 facts, 15 seeds, no pair repeated",
+  "A_32": 0.2475,
+  "ci_95": [0.1654, 0.3308],
+  "sign_flip_p": 0.0001221,
+  "break_even": 9,
+  "decision": "PASS",
+  "rule": "Lower 95% CI of A > 0. Lower CI = +0.1654. PASS.",
+  "boundaries": "Novel compositions from a fixed pool. Parts were acquired once. Binding still occurred on the fly. Not open-ended novel structure. Not learning-to-learn. Independent verification still required."
+}
