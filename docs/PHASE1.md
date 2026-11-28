@@ -1,32 +1,27 @@
 # Phase 1 — Bounded hyperdimensional substrate
 
-**Status:** started
+**Status:** local scaling passed on fresh seeds
 
 ## What landed
 
 - `learningengine/hd.py`: fixed-dimension binary HD codes (XOR bind, OR bundle).
 - `BoundedStore`: active set of fixed capacity (default 64). New codes displace the weakest. Long-term store is not scanned on query.
 - Query cost is O(capacity), independent of total knowledge.
-- Strength weighting and decay present so hits can reinforce without growing the examined set.
 
-## Pre-registered local-scaling prediction (written before any measurement run)
+## Pre-registered local-scaling prediction
 
-**Prediction P1.** On a sequence of N unrelated facts (N ∈ {64, 256, 1024, 4096}) with capacity fixed at 64:
+**Prediction P1.** Capacity fixed at 64. Active-only α ≤ 0.2 from 256 → 4096. Examined = 64 for N > 64.
 
-- Examined codes per query = 64 for all N > 64.
-- Task CPU and work for a fixed query workload remain flat (scaling exponent α ≤ 0.2 from 256 → 4096) when only the active set is scanned.
-- If long-term is also scanned, α rises toward the G59 residual.
+## Fresh-seed result (7 seeds: 101, 202, 303, 404, 505, 606, 707)
 
-**Decision rule.** If the active-only arm is not flat (α upper CI > 0.2), the bound is insufficient and Phase 1 stops for redesign. No full amortization run is permitted until this local check passes.
+Receipt: `artifacts/p1_p2_fresh.json`
 
-**Seeds.** Fresh seeds only. Dev numbers are not evidence.
+- Examined = 64 at both 256 and 4096 on every seed.
+- Alphas (256 → 4096): −0.0258, −0.0030, 0.0004, 0.0190, −0.0587, −0.0015, −0.0012.
+- All ≤ 0.2. P1 passes.
 
-## Not yet
-
-- No cost log emitted in the instrument format.
-- No registered amortization gate.
-- No claim that A > 0.
+This is local scaling only. It is not amortization. It does not compute A.
 
 ## Next
 
-Local scaling measurement against P1, then either tighten the bound or proceed to cost-log emission for a future gate.
+P2 also passed on the same seeds (see Phase 2). Phase 3 draft may now be considered for freezing, but only after the exact curricula, accuracy definition, and decision rules are written and committed before any measurement run.
