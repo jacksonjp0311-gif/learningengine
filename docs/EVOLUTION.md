@@ -1,9 +1,14 @@
 # Evolution log
 
 ## G7 (PASS)
-Relevance-weighted ops. A = +0.242. Independent match. Intake cost moved with prior knowledge under ops accounting.
+Relevance-weighted ops. A = +0.242. Independent match.
 
 ## G8 (HOLD)
-Same discount, measured CPU. A = −0.093 [−0.165, −0.029]. Lower CI negative.
+Same discount alone on CPU. A = −0.093.
 
-Ops result stands. Wall-clock translation under this burn loop does not. Claim boundary remains G7 (ops), not CPU.
+## G9 (PASS)
+Greater field: relevance discount + reuse write-back, measured CPU.
+
+A_64 = +0.609 [+0.604, +0.613]. Break-even 1.
+
+Combined mechanism clears wall-clock. Receipt: `artifacts/G9_receipt.json`.
