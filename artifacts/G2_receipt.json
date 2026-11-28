@@ -1,0 +1,14 @@
+{
+  "gate": "G2",
+  "instrument": "learning-amortization instrument-v1 / 70297af",
+  "pre_registration": "docs/PHASE3_G2.md",
+  "change": "IndexedStore: query scores at most 8 candidates",
+  "seeds": [2001, 2002, 2003, 2004, 2005, 2006, 2007],
+  "A_32": -0.1758,
+  "ci_95": [-0.2403, -0.1175],
+  "sign_flip_p": 0.01562,
+  "trend_per_task": -0.0023,
+  "decision": "HOLD",
+  "vs_G1": "A moved from -2.02 to -0.18. Residual remains. Lower CI still negative.",
+  "note": "Retrieval cost reduced. Full-cost contrast still negative. Result retained."
+}
