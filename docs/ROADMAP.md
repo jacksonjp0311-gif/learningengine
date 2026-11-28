@@ -31,11 +31,12 @@ PacketLM G59 (HOLD) localized the residual cost: state carriage and per-evaluati
 - [ ] Track ρ and state-carriage terms separately.
 - [ ] Fresh-seed check of P2 (examined stays ≤ capacity; matching summary is returned).
 
-### Phase 3 — First registered gate
-- Pre-register the exact flags, curricula (comp, unrel, mixed, long), seeds, and decision rules.
-- Run under the pinned instrument.
-- Retain the failure if A remains negative; do not re-tune after seeing the result.
-- Independent verification on a `verify-*` branch.
+### Phase 3 — First registered gate (draft structure only)
+- [x] Cost-log emitter matching instrument CSV format: `learningengine/costlog.py`.
+- [x] Draft pre-registration skeleton: `docs/PHASE3_DRAFT.md` (not registered; no run).
+- [ ] Freeze exact flags, curricula, seeds, and decision rules only after P1 and P2 pass on fresh seeds.
+- [ ] Run under the pinned instrument. Retain the failure if A remains negative.
+- [ ] Independent verification on a `verify-*` branch.
 
 ### Phase 4 — Iterate or switch
 - If A > 0 with positive lower CI: replicate on independent seeds and additional curricula.
