@@ -22,6 +22,7 @@ class Cluster:
         self.summary = self.summary.bundle(code)
 
 
+@dataclass
 class ConsolidatingStore(BoundedStore):
     """Active set holds either raw codes or cluster summaries.
 
