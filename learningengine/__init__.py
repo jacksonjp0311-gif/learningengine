@@ -5,6 +5,7 @@ from .hd import HDCode, BoundedStore, code_from_text
 from .consolidate import ConsolidatingStore, Cluster
 from .costlog import CostLog, CostRow
 from .engine import Engine, Task
+from .field import Field, Receipt
 
 __all__ = [
     "Packet",
@@ -19,4 +20,6 @@ __all__ = [
     "CostRow",
     "Engine",
     "Task",
+    "Field",
+    "Receipt",
 ]
