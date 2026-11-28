@@ -1,0 +1,19 @@
+{
+  "gate": "G1",
+  "instrument": "learning-amortization instrument-v1 / 70297af",
+  "pre_registration": "docs/PHASE3_MINIMAL.md",
+  "seeds": [1001, 1002, 1003, 1004, 1005, 1006, 1007],
+  "tasks": 32,
+  "resource": "cpu_s",
+  "continual": "Field",
+  "reference": "EmptyStart",
+  "A_32": -2.0196,
+  "ci_95": [-2.2022, -1.8519],
+  "sign_flip_p": 0.01562,
+  "trend_per_task": -0.0479,
+  "break_even": null,
+  "censored": {"continual": 0, "empty": 0},
+  "decision": "HOLD",
+  "rule": "Pass only if lower CI of A > 0. Lower CI = -2.2022. HOLD.",
+  "note": "First instrument application. Result retained. Not learning-to-learn. Local scaling (P1/P2) passed; full-cost contrast did not."
+}
