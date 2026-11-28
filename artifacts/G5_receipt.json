@@ -1,0 +1,13 @@
+{
+  "gate": "G5",
+  "instrument": "70297af",
+  "pre_registration": "docs/PHASE3_G5.md",
+  "curriculum": "16 novel compositions from a pool of 8 facts, none repeated",
+  "A_16": 0.1003,
+  "ci_95": [-0.3075, 0.3342],
+  "sign_flip_p": 0.1875,
+  "break_even": 13,
+  "decision": "HOLD",
+  "reason": "Point estimate positive. Lower CI negative. Frozen rule requires lower CI > 0.",
+  "boundaries": "Claim remains at G4. Novel compositions not established."
+}
