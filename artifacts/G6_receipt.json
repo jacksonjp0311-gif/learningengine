@@ -1,0 +1,42 @@
+{
+  "gate": "G6",
+  "title": "Expanding-pool amortization",
+  "instrument": {
+    "repo": "jacksonjp0311-gif/learning-amortization",
+    "tag": "instrument-v1",
+    "commit": "70297af"
+  },
+  "pre_registration": {
+    "doc": "docs/PHASE3_G6.md",
+    "frozen_before_run": true
+  },
+  "design": {
+    "continual_arm": "Operational (indexed ≤8, pool acquired once, novel bind on the fly, write-back)",
+    "reference_arm": "EmptyStart (clear before every task, re-acquire full pool)",
+    "curriculum": "pool 4→8→16→32 facts, +4 facts per 8 tasks, 128 tasks, novel compositions from current pool",
+    "seeds": [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115],
+    "n_seeds": 15,
+    "metric": "A = 1 - C_cont / C_base, full cost, matched accuracy"
+  },
+  "result": {
+    "A_128": 0.85,
+    "ci_95": [0.84, 0.86],
+    "break_even_task": 1,
+    "sign_flip_p": 0.0001,
+    "continual_to_empty_ratio": "1:6",
+    "seeds_positive": 15,
+    "ci_overlaps_zero": false
+  },
+  "decision": "PASS",
+  "boundaries": [
+    "Same environment — not independently verified",
+    "Unit-charge cost model, not wall-clock CPU",
+    "EmptyStart inflates baseline by discarding state each task",
+    "Pool growth is exogenous — not open-ended invention",
+    "Not a learning-to-learn claim"
+  ],
+  "prior_gates_context": {
+    "G5b_fixed_pool_novel": "PASS under original impl (+0.25), HOLD under independent reimplementation (−0.15 to −0.19)",
+    "G6_expanding_pool": "first gate passing on the compounding regime the theory predicts"
+  }
+}
