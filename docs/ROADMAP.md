@@ -22,14 +22,14 @@ PacketLM G59 (HOLD) localized the residual cost: state carriage and per-evaluati
 ### Phase 1 — Bounded hyperdimensional substrate (started)
 - [x] Extend Packet interface with fixed-dimension binary HD codes (XOR bind, OR bundle). See `learningengine/hd.py`.
 - [x] Explicit working-set bound (`BoundedStore`, capacity 64). Query examines only the active set. Long-term is not scanned.
-- [ ] Local scaling measurement against pre-registered P1 (active-only α ≤ 0.2 from 256 → 4096). Fresh seeds only.
-- [ ] If P1 fails, stop and redesign the bound. No full amortization run until local check passes.
+- [x] Local scaling harness: `examples/measure_p1.py` (dev seed; not evidence). Pre-registered P1: active-only α ≤ 0.2 from 256 → 4096.
+- [ ] Fresh-seed run of P1. If upper CI on α > 0.2, stop and redesign. No full amortization until this passes.
 
-### Phase 2 — Cost control and consolidation
-- Separate working memory from long-term store.
-- Add consolidation that moves stable codes into a cheaper form while keeping the active set small.
-- Track ρ and state-carriage terms separately so regressions are visible before a full gate.
-- Enforce the same byte-exact and matched-accuracy rules as PacketLM.
+### Phase 2 — Cost control and consolidation (started)
+- [x] `ConsolidatingStore` folds weakest active code into a cluster whose summary remains in the active set. See `learningengine/consolidate.py` and `docs/PHASE2.md` (P2).
+- [ ] Adaptive strength-based promotion.
+- [ ] Track ρ and state-carriage terms separately.
+- [ ] Fresh-seed check of P2 (examined stays ≤ capacity; matching summary is returned).
 
 ### Phase 3 — First registered gate
 - Pre-register the exact flags, curricula (comp, unrel, mixed, long), seeds, and decision rules.
