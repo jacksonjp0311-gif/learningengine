@@ -4,6 +4,7 @@ from .packets import Packet, hash_to_bits, identity_packet
 from .hd import HDCode, BoundedStore, code_from_text
 from .consolidate import ConsolidatingStore, Cluster
 from .costlog import CostLog, CostRow
+from .engine import Engine, Task
 
 __all__ = [
     "Packet",
@@ -16,4 +17,6 @@ __all__ = [
     "Cluster",
     "CostLog",
     "CostRow",
+    "Engine",
+    "Task",
 ]
