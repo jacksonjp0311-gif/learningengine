@@ -2,6 +2,7 @@
 
 from .packets import Packet, hash_to_bits, identity_packet
 from .hd import HDCode, BoundedStore, code_from_text
+from .consolidate import ConsolidatingStore, Cluster
 
 __all__ = [
     "Packet",
@@ -10,4 +11,6 @@ __all__ = [
     "HDCode",
     "BoundedStore",
     "code_from_text",
+    "ConsolidatingStore",
+    "Cluster",
 ]
