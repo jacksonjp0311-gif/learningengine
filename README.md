@@ -14,6 +14,10 @@ where \(C_{\rm cont}\) is the full cost of a continual learner and \(C_{\rm base
 
 The measurement instrument is pinned from the separate `learning-amortization` repository. This repo holds the engine under test.
 
+## Goal
+
+Positive learning amortization (A > 0, lower CI > 0) under the pinned instrument, with independent verification. Full details and phases: [docs/ROADMAP.md](docs/ROADMAP.md).
+
 ## Status
 
 - PacketLM G59 (partitioned binary packets): HOLD. Entire CI on compositional curriculum still negative. Residual cost is state carriage + evaluation slowdown (\(\rho\)), not recall quality.
